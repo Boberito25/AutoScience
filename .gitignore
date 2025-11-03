@@ -1,0 +1,35 @@
+# Bazel build outputs
+bazel-*
+.bazelcache/
+
+# Bazel local configuration (optional)
+.bazelrc.local
+
+# Bazel lock file (optional - some projects commit this, others ignore it)
+# Uncomment the next line if you want to ignore the lock file
+# MODULE.bazel.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
